@@ -6,7 +6,9 @@ st.set_page_config(page_title="Formulario de credito")
 # titulo dentro de la pagina
 st.title("Calculadora de riesgo")
 st.caption("El modelo calcula la probabilidad. Si el riesgo NO es Alto, mostramos el cronograma.")
-st.markdown("[Pagina oficial](https://www.labdatosperu.org/capacitaciones/machine-learning-con-python)")
+st.markdown("[🌐 Visita nuestra página web](https://www.labdatosperu.org/capacitaciones/machine-learning-con-python)")
+st.markdown("[🎥 Enlace a la grabación del taller](https://us06web.zoom.us/clips/share/CnncGQ2ZQwGupnyiQ2_44g)")
+
 
 salario = st.number_input("Salario mensual",min_value=1000,max_value=10000,step=200,value=2500)
 monto = st.number_input("Monto del prestamo",min_value=100,max_value=20000,step=100,value=1200)
@@ -29,4 +31,5 @@ if st.button("Calcular"):
         st.dataframe(tabla,use_container_width=True)
     else:
         st.caption("Credito Denegado")
+
 
